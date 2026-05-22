@@ -1,0 +1,62 @@
+
+build/firmware.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+00000000 <_start>:
+   0:	00010117          	auipc	sp,0x10
+   4:	00010113          	mv	sp,sp
+   8:	0a100293          	li	t0,161
+   c:	0a100313          	li	t1,161
+
+00000010 <clear_bss>:
+  10:	00628863          	beq	t0,t1,20 <call_main>
+  14:	0002a023          	sw	zero,0(t0)
+  18:	00428293          	addi	t0,t0,4
+  1c:	ff5ff06f          	j	10 <clear_bss>
+
+00000020 <call_main>:
+  20:	008000ef          	jal	28 <main>
+
+00000024 <halt>:
+  24:	0000006f          	j	24 <halt>
+
+00000028 <main>:
+  28:	07400793          	li	a5,116
+  2c:	100006b7          	lui	a3,0x10000
+  30:	0007c703          	lbu	a4,0(a5)
+  34:	02071463          	bnez	a4,5c <main+0x34>
+  38:	08c00793          	li	a5,140
+  3c:	100006b7          	lui	a3,0x10000
+  40:	0007c703          	lbu	a4,0(a5)
+  44:	02071263          	bnez	a4,68 <main+0x40>
+  48:	5555b737          	lui	a4,0x5555b
+  4c:	100007b7          	lui	a5,0x10000
+  50:	aaa70713          	addi	a4,a4,-1366 # 5555aaaa <_stack_top+0x5554aaaa>
+  54:	00e7a223          	sw	a4,4(a5) # 10000004 <_stack_top+0xfff0004>
+  58:	0000006f          	j	58 <main+0x30>
+  5c:	00178793          	addi	a5,a5,1
+  60:	00e6a023          	sw	a4,0(a3) # 10000000 <_stack_top+0xfff0000>
+  64:	fcdff06f          	j	30 <main+0x8>
+  68:	00178793          	addi	a5,a5,1
+  6c:	00e6a023          	sw	a4,0(a3)
+  70:	fd1ff06f          	j	40 <main+0x18>
+  74:	6548                	.insn	2, 0x6548
+  76:	6c6c                	.insn	2, 0x6c6c
+  78:	7266206f          	j	6279e <_stack_top+0x5279e>
+  7c:	50206d6f          	jal	s10,657e <_end+0x64da>
+  80:	6369                	.insn	2, 0x6369
+  82:	3356526f          	jal	tp,65bb6 <_stack_top+0x55bb6>
+  86:	0a32                	.insn	2, 0x0a32
+  88:	0000                	.insn	2, 0x
+  8a:	0000                	.insn	2, 0x
+  8c:	6946                	.insn	2, 0x6946
+  8e:	6d72                	.insn	2, 0x6d72
+  90:	65726177          	.insn	4, 0x65726177
+  94:	6920                	.insn	2, 0x6920
+  96:	75722073          	.insn	4, 0x75722073
+  9a:	6e6e                	.insn	2, 0x6e6e
+  9c:	6e69                	.insn	2, 0x6e69
+  9e:	Address 0x9e is out of bounds.
+
