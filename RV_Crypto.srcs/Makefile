@@ -16,7 +16,8 @@ LDFLAGS = -T $(FW_DIR)/linker.ld -nostdlib -nostartfiles
 
 OBJS = \
 	$(BUILD_DIR)/start.o \
-	$(BUILD_DIR)/main.o
+	$(BUILD_DIR)/main.o \
+	$(BUILD_DIR)/custom_instr_fixed.o
 
 MEM_WORDS = 16384
 
@@ -29,6 +30,9 @@ $(BUILD_DIR)/start.o: $(FW_DIR)/start.S | $(BUILD_DIR)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 $(BUILD_DIR)/main.o: $(FW_DIR)/main.c $(FW_DIR)/platform.h | $(BUILD_DIR)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+$(BUILD_DIR)/custom_instr_fixed.o: $(FW_DIR)/custom_instr_fixed.S | $(BUILD_DIR)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 $(BUILD_DIR)/firmware.elf: $(OBJS) $(FW_DIR)/linker.ld

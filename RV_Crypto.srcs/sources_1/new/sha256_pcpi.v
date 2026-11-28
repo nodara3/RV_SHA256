@@ -77,7 +77,7 @@ module sha256_pcpi (
 
     // Tell PicoRV32 that this instruction is being handled by the coprocessor.
     // The result is returned one clock after pcpi_valid is observed.
-    assign pcpi_wait = is_sha256_custom;
+    assign pcpi_wait = 1'b0;
 
     always @(posedge clk) begin
         if (!resetn) begin

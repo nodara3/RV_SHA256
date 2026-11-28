@@ -1,0 +1,120 @@
+xsha256sum0
+  input    = 0x00000000
+  expected = 0x00000000
+  actual   = 0x00000000
+  PASS
+xsha256sum1
+  input    = 0x00000000
+  expected = 0x00000000
+  actual   = 0x00000000
+  PASS
+xsha256sig0
+  input    = 0x00000000
+  expected = 0x00000000
+  actual   = 0x00000000
+  PASS
+xsha256sig1
+  input    = 0x00000000
+  expected = 0x00000000
+  actual   = 0x00000000
+  PASS
+xsha256sum0
+  input    = 0xffffffff
+  expected = 0xffffffff
+  actual   = 0xffffffff
+  PASS
+xsha256sum1
+  input    = 0xffffffff
+  expected = 0xffffffff
+  actual   = 0xffffffff
+  PASS
+xsha256sig0
+  input    = 0xffffffff
+  expected = 0x1fffffff
+  actual   = 0x1fffffff
+  PASS
+xsha256sig1
+  input    = 0xffffffff
+  expected = 0x003fffff
+  actual   = 0x003fffff
+  PASS
+xsha256sum0
+  input    = 0x12345678
+  expected = 0x66146474
+  actual   = 0x66146474
+  PASS
+xsha256sum1
+  input    = 0x12345678
+  expected = 0x3561abda
+  actual   = 0x3561abda
+  PASS
+xsha256sig0
+  input    = 0x12345678
+  expected = 0xe7fce6ee
+  actual   = 0xe7fce6ee
+  PASS
+xsha256sig1
+  input    = 0x12345678
+  expected = 0xa1f78649
+  actual   = 0xa1f78649
+  PASS
+xsha256sum0
+  input    = 0xdeadbeef
+  expected = 0xb62e25ac
+  actual   = 0xb62e25ac
+  PASS
+xsha256sum1
+  input    = 0xdeadbeef
+  expected = 0x345e14a3
+  actual   = 0x345e14a3
+  PASS
+xsha256sig0
+  input    = 0xdeadbeef
+  expected = 0xabd31b0b
+  actual   = 0xabd31b0b
+  PASS
+xsha256sig1
+  input    = 0xdeadbeef
+  expected = 0x689dbfec
+  actual   = 0x689dbfec
+  PASS
+xsha256sum0
+  input    = 0x80000000
+  expected = 0x20040200
+  actual   = 0x20040200
+  PASS
+xsha256sum1
+  input    = 0x80000000
+  expected = 0x02100040
+  actual   = 0x02100040
+  PASS
+xsha256sig0
+  input    = 0x80000000
+  expected = 0x11002000
+  actual   = 0x11002000
+  PASS
+xsha256sig1
+  input    = 0x80000000
+  expected = 0x00205000
+  actual   = 0x00205000
+  PASS
+xsha256sum0
+  input    = 0x00000001
+  expected = 0x40080400
+  actual   = 0x40080400
+  PASS
+xsha256sum1
+  input    = 0x00000001
+  expected = 0x04200080
+  actual   = 0x04200080
+  PASS
+xsha256sig0
+  input    = 0x00000001
+  expected = 0x02004000
+  actual   = 0x02004000
+  PASS
+xsha256sig1
+  input    = 0x00000001
+  expected = 0x0000a000
+  actual   = 0x0000a000
+  PASS

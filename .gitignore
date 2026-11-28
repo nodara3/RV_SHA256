@@ -1,0 +1,8 @@
+RV_Crypto.cache/
+RV_Crypto.hw/
+RV_Crypto.ip_user_files/
+RV_Crypto.runs/
+RV_Crypto.sim/
+
+RV_Crypto.xpr
+soc_tb_behav.wcfg
